@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="John Ronel David - Full Stack Web Developer. Portfolio, experience, and contact information.">
+    <meta name="author" content="John Ronel Maverick P. David">
+
+    <meta property="og:title" content="John Ronel David | Full Stack Developer">
+    <meta property="og:description" content="IT graduate and full-stack web developer with experience building responsive web applications, WordPress sites, and customer-focused technical support solutions.">
+    <meta property="og:image" content="https://yourdomain.com/profile.png">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="John Ronel David | Full Stack Developer">
+    <meta name="twitter:description" content="IT graduate and full-stack web developer with experience in web development and technical support.">
+    <meta name="twitter:image" content="https://yourdomain.com/profile.png">
+
+    <title>John Ronel David | Full Stack Developer</title>
+    <link rel="icon" href="favicon/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="favicon/icon-192.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header" id="top">
+        <nav class="nav" aria-label="Primary navigation">
+            <a href="#top" class="nav__logo" aria-label="Home">
+                <span class="nav__logo-mark">JD</span>
+            </a>
+
+            <div class="nav__panel" id="nav-menu">
+                <p class="nav__label">Navigation</p>
+                <ul class="nav__links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav__actions">
+                <button class="theme-btn" type="button" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+                <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+                    <span class="nav__toggle-bar"></span>
+                    <span class="nav__toggle-bar"></span>
+                    <span class="nav__toggle-bar"></span>
+                </button>
+            </div>
+            <div class="nav__backdrop" hidden></div>
+        </nav>
+
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__avatar">
+                    <img src="profile.png" alt="John Ronel David" width="160" height="160" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                    <div class="hero__avatar-fallback">JD</div>
+                </div>
+                <div class="hero__content">
+                    <p class="eyebrow">Hello, I'm</p>
+                    <h1>John Ronel Maverick P. David</h1>
+                    <p class="hero__role">
+                        <span id="typed-role">Full Stack Developer</span>
+                    </p>
+                    <span class="badge">Open to opportunities</span>
+                    <p class="hero__summary">
+                        IT graduate and full-stack web developer with experience building responsive web applications, WordPress sites, and customer-focused technical support solutions.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="#projects">View Projects</a>
+                        <a class="btn btn--ghost" href="JohnRonelDavid-Resume.pdf" target="_blank" download="John-Ronel-David-Resume.pdf">Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main id="main">
+        <section class="section reveal" id="about">
+            <div class="container">
+                <p class="eyebrow">About</p>
+                <h2>About Me</h2>
+                <p class="section-lead">
+                    I'm an IT graduate with experience in full-stack web development, WordPress, customer support, and CRM-based workflows.
+                    I build responsive, practical web applications with HTML, CSS, JavaScript, PHP, and MySQL, and I enjoy solving technical problems that make work easier for people and businesses.
+                </p>
+                <article class="card card--accent">
+                    <h3>Education</h3>
+                    <p class="card__title">Bachelor of Science in Information Technology</p>
+                    <p class="card__meta">Pampanga State Agricultural University, Magalang, Pampanga - June 2024</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--alt reveal" id="skills">
+            <div class="container">
+                <p class="eyebrow">Skills</p>
+                <h2>What I Work With</h2>
+                <div class="skills-grid">
+                    <article class="card">
+                        <h3>Frontend</h3>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Backend &amp; Platforms</h3>
+                        <ul class="tags">
+                            <li>PHP</li>
+                            <li>MySQL</li>
+                            <li>WordPress</li>
+                            <li>CRM Systems</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Technical Support</h3>
+                        <ul class="tags tags--accent">
+                            <li>PC Troubleshooting</li>
+                            <li>Hardware Setup</li>
+                            <li>Windows OS</li>
+                            <li>Python</li>
+                            <li>Arduino</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal" id="projects">
+            <div class="container">
+                <p class="eyebrow">Projects</p>
+                <h2>Featured Work</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-card__thumb project-card__thumb--psau" role="img" aria-label="Student monitoring and attendance system preview"></div>
+                        <div class="project-card__body">
+                            <ul class="tags tags--sm">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>PHP</li>
+                                <li>MySQL</li>
+                            </ul>
+                            <h3>Student Monitoring &amp; Attendance System</h3>
+                            <p>Full-stack campus system with role-based access, QR code generation and scanning, attendance monitoring, and a color-coded occupancy map.</p>
+                            <div class="project-card__links">
+                                <a href="https://github.com/johnroneldavid" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-card__thumb project-card__thumb--capstone" role="img" aria-label="Chicken meat freshness checker project preview"></div>
+                        <div class="project-card__body">
+                            <ul class="tags tags--sm">
+                                <li>ESP32</li>
+                                <li>Android Studio</li>
+                                <li>Java</li>
+                                <li>Bluetooth</li>
+                            </ul>
+                            <h3>Chicken Meat Freshness Checker</h3>
+                            <p>Capstone system that combines gas, color, and pH sensors with an Android app to classify freshness and display real-time readings.</p>
+                            <div class="project-card__links">
+                                <a href="https://github.com/johnroneldavid" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-card__thumb project-card__thumb--portfolio" role="img" aria-label="Portfolio site preview"></div>
+                        <div class="project-card__body">
+                            <ul class="tags tags--sm">
+                                <li>JavaScript</li>
+                                <li>Local Storage</li>
+                            </ul>
+                            <h3>Portfolio Site</h3>
+                            <p>Responsive personal portfolio that presents my development work, professional experience, and contact details.</p>
+                            <div class="project-card__links">
+                                <a href="#top">Live Demo</a>
+                                <a href="https://github.com/johnroneldavid" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt reveal" id="experience">
+            <div class="container">
+                <p class="eyebrow">Experience</p>
+                <h2>Work History</h2>
+                <ol class="timeline">
+                    <li class="timeline__item">
+                        <div class="timeline__dot" aria-hidden="true"></div>
+                        <article class="card">
+                            <time class="timeline__date">October 2025 - August 2026</time>
+                            <h3>Collection Associate</h3>
+                            <p class="card__meta">Sutherland</p>
+                            <ul>
+                                <li>Contacted customers with past-due credit card accounts, negotiated payment arrangements and hardship programs, and documented interactions in CRM systems.</li>
+                                <li>Managed inbound and outbound collections calls, resolved payment disputes, and maintained 95%+ quality compliance, including 100% QA scores in the final two months.</li>
+                            </ul>
+                        </article>
+                    </li>
+                    <li class="timeline__item">
+                        <div class="timeline__dot" aria-hidden="true"></div>
+                        <article class="card">
+                            <time class="timeline__date">November 2024 - May 2025</time>
+                            <h3>Customer Service Representative</h3>
+                            <p class="card__meta">Concentrix</p>
+                            <ul>
+                                <li>Provided phone-based customer and technical support for account- and system-related concerns.</li>
+                                <li>Maintained accurate CRM records while meeting quality and service performance targets.</li>
+                            </ul>
+                        </article>
+                    </li>
+                    <li class="timeline__item">
+                        <div class="timeline__dot" aria-hidden="true"></div>
+                        <article class="card">
+                            <time class="timeline__date">January 2024 - June 2024</time>
+                            <h3>Web Developer Intern</h3>
+                            <p class="card__meta">Servo IT Solutions</p>
+                            <ul>
+                                <li>Developed and maintained 5-7 WordPress websites for hotel clients using WordPress and Elementor.</li>
+                                <li>Customized layouts and functionality with HTML, CSS, JavaScript, and PHP, and delivered client-requested content and design updates.</li>
+                            </ul>
+                        </article>
+                    </li>
+                    <li class="timeline__item">
+                        <div class="timeline__dot" aria-hidden="true"></div>
+                        <article class="card">
+                            <time class="timeline__date">June 2023 - December 2023</time>
+                            <h3>Full Stack Web Developer, Contract</h3>
+                            <p class="card__meta">Pampanga State Agricultural University</p>
+                            <ul>
+                                <li>Developed a Student Monitoring and Attendance System from client requirements, mockups, and technical documentation.</li>
+                                <li>Built role-based administrator and student features, including QR attendance, occupancy tracking, and an interactive campus map.</li>
+                            </ul>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section reveal" id="contact">
+            <div class="container">
+                <p class="eyebrow">Contact</p>
+                <h2>Let's Connect</h2>
+                <p class="section-lead">Reach out for collaborations, opportunities, or just to say hello.</p>
+                <div class="contact-grid">
+                    <button class="contact-card" type="button" data-copy="johndavid2715@gmail.com">
+                        <span class="contact-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+                        </span>
+                        <span class="contact-card__text">
+                            <span class="contact-card__label">Email</span>
+                            <span class="contact-card__value">johndavid2715@gmail.com</span>
+                        </span>
+                        <span class="contact-card__hint">Click to copy</span>
+                    </button>
+
+                    <a class="contact-card" href="https://www.linkedin.com/in/john-ronel-maverick-david-2589b5330/" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </span>
+                        <span class="contact-card__text">
+                            <span class="contact-card__label">LinkedIn</span>
+                            <span class="contact-card__value">john-ronel-maverick-david</span>
+                        </span>
+                    </a>
+
+                    <a class="contact-card" href="https://github.com/johnroneldavid" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-card__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </span>
+                        <span class="contact-card__text">
+                            <span class="contact-card__label">GitHub</span>
+                            <span class="contact-card__value">johnroneldavid</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>&copy; <span id="year"></span> John Ronel David. All rights reserved.</p>
+            <div class="footer__links">
+                <a href="https://github.com/johnroneldavid" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/john-ronel-maverick-david-2589b5330/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
