@@ -45,6 +45,11 @@
     box-sizing: border-box;
 }
 
+a,
+button {
+    -webkit-tap-highlight-color: transparent;
+}
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: calc(var(--nav-h) + 20px);
@@ -555,15 +560,15 @@ h3 {
     background-position: center;
 }
 
-.project-card__thumb--psau {
-    background-image: linear-gradient(135deg, #2bc500c1, #cfef00);
+.project-card__thumb--portfolio {
+    background-image: linear-gradient(135deg, #2563eb, #0ea5e9);
 }
 
-.project-card__thumb--capstone {
+.project-card__thumb--quiz {
     background-image: linear-gradient(135deg, #7c3aed, #ec4899);
 }
 
-.project-card__thumb--portfolio {
+.project-card__thumb--todo {
     background-image: linear-gradient(135deg, #059669, #2563eb);
 }
 
